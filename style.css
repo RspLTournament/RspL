@@ -220,3 +220,11 @@ body::before {
 
 header { background: rgba(7,11,24,.88); }
 .scene { background: rgba(7,11,24,.6); }
+
+.event {
+  background: rgba(7, 11, 24, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+header { background: #070b18; }
