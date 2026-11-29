@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600">
+ <defs>
+  <radialGradient id="b" cy="40%" r="75%">
+   <stop offset="0" stop-color="#28457f"/>
+   <stop offset="1" stop-color="#070b18"/>
+  </radialGradient>
+  <linearGradient id="f" x2="1" y2="1">
+   <stop offset="0" stop-color="#fff"/>
+   <stop offset="1" stop-color="#8fa0c0"/>
+  </linearGradient>
+  <radialGradient id="c" cx="35%" cy="35%" r="75%">
+   <stop offset="0" stop-color="#fff2cf"/>
+   <stop offset="1" stop-color="#8a5f28"/>
+  </radialGradient>
+ </defs>
+ <rect width="900" height="1600" fill="url(#b)"/>
+ <path d="M250 1050H650L880 1600H20ZM450 1250V1600M162 1250H738" fill="none" stroke="#8fb4ff" stroke-width="4" opacity=".4"/>
+ <ellipse cx="450" cy="1080" rx="170" ry="30" opacity=".4"/>
+ <g transform="translate(450 750) rotate(35) scale(1.5)">
+  <path d="M-50 20L-170-220Q-140-270-110-230Q-80-285-50-240Q-25-295 0-245Q25-295 50-240Q80-285 110-230Q140-270 170-220L50 20Z" fill="url(#f)"/>
+  <path d="M-40 20L-110-230M-20 20L-50-240M0 20V-245M20 20L50-240M40 20L110-230" stroke="#6f7f9f" stroke-width="3"/>
+  <path d="M-85-60Q0-20 85-60M-125-140Q0-90 125-140" fill="none" stroke="#fff" stroke-width="7"/>
+  <path d="M-54 15Q-62 120 0 122Q62 120 54 15Z" fill="url(#c)"/>
+  <path d="M-54 15H54L56 40H-56Z" fill="#c9283e"/>
+ </g>
+</svg>
