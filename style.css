@@ -228,3 +228,13 @@ header { background: rgba(7,11,24,.88); }
 }
 
 header { background: #070b18; }
+
+.event {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.event h3, .event dl {
+  text-shadow: 0 1px 4px #000;
+}
